@@ -29,7 +29,10 @@ O Scripta Acadêmico está em uso no site do autor: [www.robertocardosofreire.co
 
 ## Documentação
 
-- [Documentação (português, PDF)](scripta-academico-documentacao-pt-br.pdf), com os módulos, os requisitos, os limites e as notas de versão.
+Os módulos, os requisitos, os limites e as notas de versão estão na documentação em PDF:
+
+- [Documentação (português)](scripta-academico-documentacao-pt-br.pdf)
+- [Documentation (English)](scripta-academico-documentation-en.pdf)
 
 ## Documentos utilizados
 
