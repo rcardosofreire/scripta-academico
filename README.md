@@ -48,7 +48,7 @@ WORLD WIDE WEB CONSORTIUM. **Web Content Accessibility Guidelines (WCAG) 2.2**. 
 
 ## Como citar
 
-SILVA, Roberto Cardoso Freire da. **Scripta Acadêmico**: sistema de gestão de conteúdo voltado à vida acadêmica. 2026. DOI: https://doi.org/10.5281/zenodo.25699965.
+SILVA, Roberto Cardoso Freire da. **Scripta Acadêmico**: sistema de gestão de conteúdo voltado à vida acadêmica. 2026. DOI: https://doi.org/10.5281/zenodo.25699964.
 
 ## Autoria e direitos
 
