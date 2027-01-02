@@ -54,6 +54,6 @@ SILVA, Roberto Cardoso Freire da. **Scripta Acadêmico**: sistema de gestão de 
 
 Concepção e desenvolvimento: Roberto Cardoso Freire da Silva, professor e pesquisador, Editor Responsável pela Revista Educação e Cultura Contemporânea.
 
-Desenvolvimento assistido por Inteligência Artificial (Claude Opus 5.6, da Anthropic), sob a concepção, a direção, a revisão e a validação de Roberto Cardoso Freire da Silva. As fases e a finalidade do uso estão na documentação.
+Concebido, dirigido, revisado e validado por Roberto Cardoso Freire da Silva e desenvolvido com a assistência de Inteligência Artificial generativa (Claude Opus 5.6, da Anthropic), orientada por habilidades (skills) criadas pelo próprio autor. As fases e a finalidade do uso estão na documentação.
 
 © 2026 Roberto Cardoso Freire da Silva. Todos os direitos reservados. Os textos e as imagens desta página não podem ser reproduzidos nem usados sem autorização.
